@@ -1,1 +1,1 @@
-This product is made with the support of 🐝[1Hive](https://wiki.1hive.org/)
+This product is made with the support of [1Hive](🐝https://wiki.1hive.org/)
