@@ -1,4 +1,4 @@
-Quest is a platform allowing different stakeholders to interact easily and interactively through a quest.
+Quests is a platform allowing different stakeholders to interact easily and interactively through a quest.
 A single quest is basically a fundable task where some people can complete it and earn a reward (eg. $HNY).
 
 There are three hats and you can wear multiples at once:
