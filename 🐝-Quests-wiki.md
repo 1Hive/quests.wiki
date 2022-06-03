@@ -1,5 +1,3 @@
-# Quests wiki
-
 There is already an official wiki [here]( https://wiki.1hive.org/projects/quests) (WIP) but below is focusing on how to use the dapp.
 
 ## Roles
